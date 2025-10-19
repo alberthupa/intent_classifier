@@ -7,8 +7,3 @@ Of course the topics are somehow interconnected, but i don't have mapped their r
 
 
 
-####
-from these files:
-
-extract unique techniques proposed (regardless of source file), for each of them identify what technology / assets they need, summarise how init scenarios must be preprocessed for it how it is applied on first step / node of an agent. save it file techniques.md
-i am talking only about base techniques, so far not 2 step thinking
